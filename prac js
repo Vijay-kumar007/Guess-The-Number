@@ -1,1 +1,18 @@
-
+<h1 id="h1tag">Guess the number</h1>
+<input type="number" id="guess">
+<button id="butid" onclick= check()> check</button>
+<script>
+  var guess = document.getElementById("guess")
+  var but = document.getElementById("butid")
+  var h1 = document.getElementById("h1tag")
+  var random = Math.floor(Math.random() * 10) + 1
+  function check(){
+    var val = guess.value
+    if(val === random){
+      console.log("the number predicted is correct")
+    }
+    else{
+      console.log("the number predicted was wrong")
+    }
+  }
+</script>
